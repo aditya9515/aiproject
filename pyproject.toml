@@ -1,0 +1,16 @@
+[project]
+name = "aiproject"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.129.0",
+    "geopandas>=1.1.2",
+    "joblib>=1.5.3",
+    "networkx>=3.6.1",
+    "pandas>=3.0.0",
+    "python-multipart>=0.0.22",
+    "scikit-learn>=1.8.0",
+    "uvicorn>=0.40.0",
+]
